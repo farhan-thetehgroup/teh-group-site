@@ -213,51 +213,92 @@ const UpcomingEvents = () => {
     //     "Responsible AI",
     //   ],
     // },
+    // {
+    //   id: 12,
+    //   title: "Nexus Hong Kong 2026",
+    //   date: "2026-10-27",
+    //   time: "08:00 – 15:30 (GMT+8)",
+    //   location: "Hopewell Hotel, Hong Kong",
+    //   type: "Conference",
+    //   attendees: "Limited",
+    //   description:
+    //     "Step into the future of enterprise technology at Nexus Hong Kong—where AI ambition meets cybersecurity reality. This exclusive gathering brings together CIOs, CISOs, architects, and digital leaders to explore how modern organizations are designing AI-first, data-driven ecosystems while defending against increasingly sophisticated threats.",
+    //   image:
+    //     "https://storage.thetehgroup.com/flmngr-prod/images/6a6989419bba9_nexus%20hk%20reg%20page-01.webp",
+    //   registrationStatus: "Open",
+    //   registrationLink:
+    //     "https://event.thetehgroup.com/nexus-hong-kong-2026/overview?token=ZT0xZDcwY2MwMC04ZDIzLTQ1NzAtYjNkNC00YTNkYmUwYTA4YzkmcmM9UUNXNFZUT0FBNQ%3d%3d",
+    //   highlights: [
+    //     "One-to-One Meetings",
+    //     "Technology Showcase",
+    //     "Expert-Led Sessions",
+    //   ],
+    // },
+    // {
+    //   id: 13,
+    //   title:
+    //     "Putting AI to Work For Malaysia: Building the Connected, Intelligent Enterprise",
+    //   date: "2026-10-29",
+    //   time: "11:00 – 14:00 (GMT+8)",
+    //   location: "Le Méridien Kuala Lumpur, Malaysia",
+    //   type: "Executive Session",
+    //   attendees: "Limited",
+    //   description:
+    //     "This session explores how enterprises can move from isolated AI experiments to enterprise-wide AI execution by bringing together AI, data and workflows on a trusted, connected platform. It focuses on how ServiceNow and Google Cloud are enabling organizations to unlock real-time intelligence, automate complex workflows, empower employees in the tools they already use, and build AI agents that can coordinate across ecosystems.",
+    //   image:
+    //     "https://storage.thetehgroup.com/flmngr-prod/images/6aa23e6818a48_6a880f52e2905_reg%20banner%20(2).png",
+    //   registrationStatus: "Open",
+    //   registrationLink:
+    //     "https://event.thetehgroup.com/putting-ai-to-work-for-malaysia-building-the-connected-intelligent-enterprise/overview?token=ZT0zNjkwODc1NC1iYTI0LTRiOTctYTQyZC03NjY5Y2NhZjgzMDAmcmM9T0pNMUtFT1RFUA%3d%3d",
+    //   highlights: [
+    //     "Enterprise AI",
+    //     "Connected Workflows",
+    //     "Responsible AI",
+    //   ],
+    // },
     {
-      id: 12,
-      title: "Nexus Hong Kong 2026",
-      date: "2026-10-27",
-      time: "08:00 – 15:30 (GMT+8)",
-      location: "Hopewell Hotel, Hong Kong",
-      type: "Conference",
-      attendees: "Limited",
+      id: 1,
+      title: "Serve, Rally, Connect: An After-Hours Pickleball Mixer",
+      date: "2026-12-17",
+      time: "16:30 – 19:30 (GMT+8)",
+      location: "Pickle Up, 1 Orchid Club Road, #01-34, Singapore 769162",
+      type: "Sport Event",
+      attendees: "30+",
       description:
-        "Step into the future of enterprise technology at Nexus Hong Kong—where AI ambition meets cybersecurity reality. This exclusive gathering brings together CIOs, CISOs, architects, and digital leaders to explore how modern organizations are designing AI-first, data-driven ecosystems while defending against increasingly sophisticated threats.",
+        "Step off the clock and onto the court for an afternoon of fast-paced rallies and effortless networking. Reserved exclusively for Singapore’s HR and Finance executives, this invite-only social swaps stiff mixers and boardroom panels for genuine camaraderie and high-energy play. ",
       image:
-        "https://storage.thetehgroup.com/flmngr-prod/images/6a6989419bba9_nexus%20hk%20reg%20page-01.webp",
+        "https://storage.thetehgroup.com/flmngr-prod/images/6b1260d29c9e0_banner crm-2.png",
       registrationStatus: "Open",
       registrationLink:
-        "https://event.thetehgroup.com/nexus-hong-kong-2026/overview?token=ZT0xZDcwY2MwMC04ZDIzLTQ1NzAtYjNkNC00YTNkYmUwYTA4YzkmcmM9UUNXNFZUT0FBNQ%3d%3d",
+        "https://event.thetehgroup.com/s/XG8K2DTFON",
       highlights: [
-        "One-to-One Meetings",
-        "Technology Showcase",
-        "Expert-Led Sessions",
+        "Sport Event",
+        "Networking Event",
       ],
     },
     {
-      id: 13,
-      title:
-        "Putting AI to Work For Malaysia: Building the Connected, Intelligent Enterprise",
-      date: "2026-10-29",
-      time: "11:00 – 14:00 (GMT+8)",
-      location: "Le Méridien Kuala Lumpur, Malaysia",
-      type: "Executive Session",
-      attendees: "Limited",
-      description:
-        "This session explores how enterprises can move from isolated AI experiments to enterprise-wide AI execution by bringing together AI, data and workflows on a trusted, connected platform. It focuses on how ServiceNow and Google Cloud are enabling organizations to unlock real-time intelligence, automate complex workflows, empower employees in the tools they already use, and build AI agents that can coordinate across ecosystems.",
-      image:
-        "https://storage.thetehgroup.com/flmngr-prod/images/6aa23e6818a48_6a880f52e2905_reg%20banner%20(2).png",
-      registrationStatus: "Open",
-      registrationLink:
-        "https://event.thetehgroup.com/putting-ai-to-work-for-malaysia-building-the-connected-intelligent-enterprise/overview?token=ZT0zNjkwODc1NC1iYTI0LTRiOTctYTQyZC03NjY5Y2NhZjgzMDAmcmM9T0pNMUtFT1RFUA%3d%3d",
-      highlights: [
-        "Enterprise AI",
-        "Connected Workflows",
-        "Responsible AI",
-      ],
-    },
+        id: 2,
+        title: "Nexus Philippines 2027",
+        date: "2027-02-11",
+        time: "08:00 – 16:00 (GMT+8)",
+        location: "Makati Diamond Hotel, Philippines",
+        type: "Conference",
+        attendees: "Limited",
+        description:
+          "Join CIOs, CISOs, technology leaders, and digital decision-makers as we explore the future of enterprise technology-where AI innovation meets cybersecurity.",
+        image:
+          "https://storage.thetehgroup.com/flmngr-prod/images/6b0381ce7cf77_img ph 2027_Artboard 9.png",
+        registrationStatus: "Open",
+        registrationLink:
+          "https://event.thetehgroup.com/s/ZMBOWD8ORA",
+        highlights: [
+          "One-to-One Meetings",
+          "Technology Showcase",
+          "Expert-Led Sessions",
+        ],
+      },
     {
-      id: 9,
+      id: 2,
       title: "Tech Fest 2027",
       date: "2027-05-21",
       time: "08:00 – 16:00 (GMT+8)",
@@ -279,26 +320,7 @@ const UpcomingEvents = () => {
         "2000+ Senior Tech Leaders",
       ],
     },
-    // {
-    //   id: 2,
-    //   title: "Cloudflare Immerse Hong Kong 2026",
-    //   date: "2026-06-10",
-    //   location: "Grand Hyatt Manila, Philippines",
-    //   type: "Exclusive Luncheon",
-    //   attendees: "20+",
-    //   description:
-    //     "Join us for an exclusive Data Leadership Luncheon, where it enables organizations to turn master data into a trusted asset by more effectively managing, gathering, sharing, and publishing master data across the business.",
-    //   image:
-    //     "https://storage.thetehgroup.com/flmngr-prod/images/696743cf0534e_StiboSystem%20WebPage%2016x9.webp",
-    //   registrationStatus: "Open",
-    //   registrationLink:
-    //     "https://event.thetehgroup.com/unlock-the-power-of-trusted-data-learn-share-and-apply/overview?token=ZT1lMmRmOWQ3NC01YmY2LTQwN2ItOWRhNS1iOTFjMWFhZGNiNGMmcmM9WTlJN1NKQUUxWQ%3d%3d",
-    //   highlights: [
-    //     "Business Strategy",
-    //     "Exclusive Luncheon Roundtable",
-    //     "Exclusive Executive Session",
-    //   ],
-    // },
+    
     // {
     //   id: 4,
     //   title: "Beyond Passwords: Securing the Workforce with Zero Trust – Exclusive Luncheon Roundtable",
