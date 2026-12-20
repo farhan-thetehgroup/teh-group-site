@@ -1,8 +1,9 @@
 // sections/WhyPartner.jsx
 import { useEffect, useMemo, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { Badge } from "../Badge";
 import { Rocket } from "lucide-react";
+
+import { Badge } from "../Badge";
 
 const highlightStats = [
   {

@@ -5,6 +5,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { Calendar, Users, Clock, Sparkles } from "lucide-react";
+
 import ExperienceModal from "../ExperienceModal";
 
 gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
@@ -586,7 +587,7 @@ const EventExperience = () => {
                             {/* Gallery Count */}
                             <div className="flex flex-col items-center p-2 sm:p-3 rounded-xl bg-blue-500/10 border border-blue-400/20">
                               <div className="w-3.5 h-3.5 sm:w-4 sm:h-4 mb-1 flex items-center justify-center">
-                                <div className="w-2 h-2 rounded-full bg-blue-400"></div>
+                                <div className="w-2 h-2 rounded-full bg-blue-400" />
                               </div>
                               <span className="text-xs text-gray-400 mb-0.5">
                                 Photos

@@ -8,6 +8,7 @@ import {
   Quote,
   Star,
 } from "lucide-react";
+
 import { Badge } from "../Badge";
 import VideoModal from "../VideoModal";
 
@@ -300,7 +301,7 @@ const Testimonials = () => {
                 <div className="flex items-center gap-4 sm:gap-6">
                   {/* Avatar */}
                   <div className="relative flex-shrink-0">
-                    <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-emerald-400 rounded-full blur-lg opacity-50"></div>
+                    <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-emerald-400 rounded-full blur-lg opacity-50" />
                     <img
                       src={currentTestimonial.avatar}
                       alt={currentTestimonial.name}

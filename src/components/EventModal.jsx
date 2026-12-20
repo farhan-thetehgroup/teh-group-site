@@ -1,6 +1,7 @@
 import { useEffect, useState, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Calendar, MapPin, Users, ExternalLink, Play } from "lucide-react";
+
 import { GalleryModal } from "./GalleryModal";
 
 // Add global style to hide scrollbar

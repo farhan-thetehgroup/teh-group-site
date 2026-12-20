@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { Award, Globe, TrendingUp, Play, Sparkles } from "lucide-react";
+
 import VideoModal from "../VideoModal";
 import { VIDEO_TEASER_SRC } from "../../constants";
 import { Badge } from "../Badge";

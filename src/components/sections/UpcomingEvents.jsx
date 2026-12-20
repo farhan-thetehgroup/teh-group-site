@@ -13,6 +13,7 @@ import {
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
+
 import UpcomingEventModal from "../UpcomingEventModal";
 import VideoModal from "../VideoModal";
 import { Badge } from "../Badge";

@@ -217,7 +217,7 @@ const Footer = () => {
             <h4 className="text-2xl font-black tracking-[0.15em] text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500 mb-2">
               OFFICES
             </h4>
-            <div className="w-24 h-0.5 mx-auto bg-gradient-to-r from-transparent via-emerald-400 to-transparent"></div>
+            <div className="w-24 h-0.5 mx-auto bg-gradient-to-r from-transparent via-emerald-400 to-transparent" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {offices.map((office) => (
@@ -226,7 +226,7 @@ const Footer = () => {
                 className="relative group backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-emerald-400/30 transition-all duration-300 shadow-lg hover:shadow-2xl hover:shadow-emerald-500/20"
               >
                 {/* Glass card glow effect */}
-                <div className="absolute -inset-0.5 bg-gradient-to-r from-emerald-400/20 via-cyan-400/20 to-blue-500/20 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10"></div>
+                <div className="absolute -inset-0.5 bg-gradient-to-r from-emerald-400/20 via-cyan-400/20 to-blue-500/20 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10" />
 
                 <div className="space-y-3 relative z-10">
                   <div className="font-bold text-white text-lg mb-1">
