@@ -36,8 +36,8 @@ const MainWebsite = () => {
   return (
     <>
       <main className="bg-black text-white overflow-x-hidden">
-        {sectionList.map(({ label, Component, lazy }) => (
-          <Component />
+        {sectionList.map(({ label, Component }) => (
+          <Component key={label} />
         ))}
       </main>
       <WhatsAppButton />

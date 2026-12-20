@@ -7,6 +7,7 @@ import {
   Handshake,
   Quote,
 } from "lucide-react";
+
 import { Badge } from "../Badge";
 
 const ClientTestimonials = () => {

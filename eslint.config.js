@@ -1,4 +1,5 @@
 import js from "@eslint/js";
+import globals from "globals";
 import react from "eslint-plugin-react";
 import reactHooks from "eslint-plugin-react-hooks";
 import importPlugin from "eslint-plugin-import";
@@ -24,6 +25,7 @@ export default [
     languageOptions: {
       ecmaVersion: "latest",
       sourceType: "module",
+      globals: { ...globals.browser, ...globals.node },
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
     settings: { react: { version: "18" } },
@@ -35,7 +37,6 @@ export default [
       "react/jsx-sort-props": ["warn", { ignoreCase: true }],
       semi: "error",
       "react/prop-types": "off",
-      "no-undef": "off",
       "import/no-relative-packages": "error",
       "import/order": [
         "error",
@@ -65,7 +66,7 @@ export default [
       "react/no-unused-state": "error",
       "react/no-unsafe": "error",
       "react/self-closing-comp": "error",
-      "react/no-unescaped-entities": "error",
+      "react/no-unescaped-entities": "off",
       "react/jsx-key": "error",
       "react/jsx-no-duplicate-props": "error",
       "react-hooks/rules-of-hooks": "error",

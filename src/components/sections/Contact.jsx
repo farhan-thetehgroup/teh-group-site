@@ -2,9 +2,10 @@
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { Mail } from "lucide-react";
+
 import useRecaptcha from "../../utils/useRecaptcha";
 import { Badge } from "../Badge";
-import { Mail } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 

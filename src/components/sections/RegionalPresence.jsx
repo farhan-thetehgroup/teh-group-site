@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Globe } from "lucide-react";
+
 import { Badge } from "../Badge";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -449,7 +450,7 @@ const RegionalPresence = () => {
                 Countries
               </div>
             </div>
-            <div className="h-8 w-px bg-white/20"></div>
+            <div className="h-8 w-px bg-white/20" />
             <div className="text-center">
               <div className="text-2xl font-bold text-cyan-400">
                 {
@@ -461,7 +462,7 @@ const RegionalPresence = () => {
                 Strong Markets
               </div>
             </div>
-            <div className="h-8 w-px bg-white/20"></div>
+            <div className="h-8 w-px bg-white/20" />
             <div className="text-center">
               <div className="text-2xl font-bold text-blue-400">
                 {locations.filter((loc) => loc.status === "Operational").length}

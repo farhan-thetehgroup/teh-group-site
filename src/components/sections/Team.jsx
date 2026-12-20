@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { Users, Mail } from "lucide-react";
+
 import { Badge } from "../Badge";
 
 const founder = {

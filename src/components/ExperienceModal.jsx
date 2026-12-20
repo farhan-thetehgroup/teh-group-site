@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Calendar, Users, Clock, Image as ImageIcon } from "lucide-react";
+
 import { GalleryModal } from "./GalleryModal";
 
 // Add global style to hide scrollbar

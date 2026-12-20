@@ -6,6 +6,7 @@ import {
   useTransform,
 } from "framer-motion";
 import { Award, Globe, TrendingUp, Play, Sparkles } from "lucide-react";
+
 import VideoModal from "../VideoModal";
 import { Badge } from "../Badge";
 

@@ -9,6 +9,7 @@ import {
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
+
 import EventModal from "../EventModal";
 import { Badge } from "../Badge";
 
